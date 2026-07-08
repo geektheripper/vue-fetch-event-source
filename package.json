@@ -2,7 +2,7 @@
     "name": "@geektr/vue-fetch-event-source",
     "description": "useEventSource from @vueuse/core, powered by @microsoft/fetch-event-source (POST / custom headers / custom fetch)",
     "author": "geektr",
-    "version": "0.0.2",
+    "version": "0.1.0",
     "type": "module",
     "packageManager": "pnpm@10.18.3",
     "main": "./dist/index.cjs",
